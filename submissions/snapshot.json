@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:57:50Z",
+  "generated_at": "2026-12-16T09:01:59Z",
   "installation_id": "6763d2de-c60b-4ae2-9698-561adb724d8f",
   "integrity_flags": [],
-  "log_head_hash": "8412a7612e264e159020321d23014511b5db6daf49c3051d9d37009f5649bddd",
-  "log_head_seq": 52,
-  "previous_commit": "2b2bc29ffa79f06884f501f0ac9b71c404efea9a",
-  "previous_snapshot_hash": "4155bbd4e09c8e7c12c308acf406f3064645fe4bc22057a69e998ff6dbb5e448",
+  "log_head_hash": "e5b452a9c6f594d02306a245691b0be65c619922f53275755083d6505ab80616",
+  "log_head_seq": 64,
+  "previous_commit": "22fbf85876b6d5caca26a06cfde96bc92586578e",
+  "previous_snapshot_hash": "25b510fec3679c7f607ba9b29f09e3c52a286fead2223f85244b5ab9a3ed954b",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "ed58738f-07e3-4d5e-b1c4-961707c721bc",
+  "snapshot_id": "a316dd4a-bd43-4dff-96ac-a7ce05d4780f",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -298,7 +298,7 @@
           },
           {
             "activity_id": "m3-match-ops",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 5,
               "score": 5
@@ -325,7 +325,7 @@
           },
           {
             "activity_id": "m3-predict-stack",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -343,7 +343,7 @@
           },
           {
             "activity_id": "m3-real-life",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -362,7 +362,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m3-stack-queue"
       },
       {
@@ -654,7 +657,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 224
+    "xp_total": 228
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
