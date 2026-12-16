@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T07:44:02Z",
+  "generated_at": "2026-12-16T08:52:05Z",
   "installation_id": "6763d2de-c60b-4ae2-9698-561adb724d8f",
   "integrity_flags": [],
-  "log_head_hash": "e8798954df3c27535a7639721f7fa26ca66ce7387073f6b6a7a7ec2180b84654",
-  "log_head_seq": 30,
-  "previous_commit": "32ff4340b1522d9e7ba04b1bce51d7b1549e0269",
-  "previous_snapshot_hash": "5ccf1a8a19f9b26307cf9241bbadb8e5cafc1e15a645234c36d46ae2bfc26c20",
+  "log_head_hash": "ce17dcff746d8bb82098a7ec5d9b6ad7eb13c239c9fdd85ce4283d779560fb39",
+  "log_head_seq": 42,
+  "previous_commit": "3a197e2e10a6bf994ce31993e9648379744784cc",
+  "previous_snapshot_hash": "0314037cb4cb05768f7fb4b44b44e2f447bb2d05b197472bd1a244c7701f13cc",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "21757bad-d734-4bd4-9940-f1e7f00bc775",
+  "snapshot_id": "161b0d45-3d5d-47e3-b8b3-726df5a667b2",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-16T07:35:38Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-16T07:44:45Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -220,7 +224,7 @@
           },
           {
             "activity_id": "m2-predict-reverse",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -248,7 +252,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 6000
+        },
         "module_id": "m2-pointers-window"
       },
       {
@@ -620,7 +627,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 148
+    "xp_total": 152
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
